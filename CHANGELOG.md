@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.1 (2026-12-06)
+
+- EdgePlay is now called **EdgeStart**. Your games, settings and playtime stay as they are (the Store id is still `edgeplay`).
+
 ## 1.3.0 (2026-12-06)
 
 - With Raidtech Edge Hub 0.16.1 or later, the game you are playing (cover, name, timer) shows in an Edge Island drawn

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="EdgePlay: your installed games by touch on the CORSAIR XENEON EDGE">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="EdgeStart: your installed games by touch on the CORSAIR XENEON EDGE">
   <defs>
     <style>text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }</style>
     <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0f3d"/><stop offset="1" stop-color="#8a3a3a"/></linearGradient>
@@ -14,7 +14,7 @@
 
   <!-- left column: 64 from the edge, from y 66 (top of the Edge) to y 254 (bottom of the Edge) -->
   <svg x="64" y="66" width="68" height="68" viewBox="0 0 120 120"><rect width="120" height="120" rx="26" fill="#F4B63F"/><g transform="translate(0 -2)"><path d="M52 18H68Q74 18 74 24V46H96Q102 46 102 52V68Q102 74 96 74H74V96Q74 102 68 102H52Q46 102 46 96V74H24Q18 74 18 68V52Q18 46 24 46H46V24Q46 18 52 18Z" fill="#A87816" transform="translate(0 5)"/><path d="M52 18H68Q74 18 74 24V46H96Q102 46 102 52V68Q102 74 96 74H74V96Q74 102 68 102H52Q46 102 46 96V74H24Q18 74 18 68V52Q18 46 24 46H46V24Q46 18 52 18Z" fill="#151A2C"/><g fill="#F4B63F" fill-opacity=".55"><path d="M60 27L54 36H66Z"/><path d="M60 93L54 84H66Z"/><path d="M27 60L36 54V66Z"/><path d="M93 60L84 54V66Z"/></g><circle cx="60" cy="60" r="7" fill="#E6EEF5" fill-opacity=".08"/></g></svg>
-  <text x="150" y="118" font-size="50" font-weight="800" fill="#ffffff" letter-spacing="-0.5">EdgePlay</text>
+  <text x="150" y="118" font-size="50" font-weight="800" fill="#ffffff" letter-spacing="-0.5">EdgeStart</text>
   <text x="64" y="180" font-size="22" font-weight="600" fill="#eef2f6">Your games, one tap away, on your</text>
   <text x="64" y="210" font-size="22" font-weight="600" fill="#f4b63f">CORSAIR XENEON EDGE</text>
   <text x="64" y="254" font-size="15" fill="#8b95a5">Steam and Epic Games. Free and open source.</text>
@@ -24,7 +24,7 @@
     <rect x="1" y="17" width="578" height="170" rx="18" fill="#07090d" stroke="#2a303c" stroke-width="2"/>
     <rect x="12" y="28" width="556" height="148" rx="8" fill="#0a0d12"/>
 
-    <!-- dock: EdgePlay selected -->
+    <!-- dock: EdgeStart selected -->
     <rect x="20" y="36" width="44" height="132" rx="10" fill="#141922"/>
     <rect x="29" y="44" width="26" height="26" rx="8" fill="#3a3270"/>
     <use href="#cross" transform="translate(32.4 46.4) scale(.2)" fill="#ffffff"/>
@@ -35,11 +35,11 @@
     </g>
 
     <!-- top bar: title, shelves (Recent underlined), Surprise me outlined, gear -->
-    <text x="74" y="50" font-size="11" font-weight="800" fill="#eef2f6">EdgePlay</text>
-    <text x="134" y="50" font-size="8.5" font-weight="700" fill="#eef2f6">Recent</text>
-    <rect x="132" y="54" width="32" height="1.5" fill="#f4b63f"/>
-    <text x="174" y="50" font-size="8.5" fill="#8b95a5">Playtime</text>
-    <text x="216" y="50" font-size="8.5" fill="#8b95a5">A-Z</text>
+    <text x="74" y="50" font-size="11" font-weight="800" fill="#eef2f6">EdgeStart</text>
+    <text x="142" y="50" font-size="8.5" font-weight="700" fill="#eef2f6">Recent</text>
+    <rect x="140" y="54" width="32" height="1.5" fill="#f4b63f"/>
+    <text x="182" y="50" font-size="8.5" fill="#8b95a5">Playtime</text>
+    <text x="224" y="50" font-size="8.5" fill="#8b95a5">A-Z</text>
     <rect x="470" y="38" width="64" height="16" rx="4" fill="none" stroke="#f4b63f" stroke-width="1.4"/>
     <text x="502" y="49" font-size="7.5" font-weight="700" fill="#f4b63f" text-anchor="middle">Surprise me</text>
     <rect x="540" y="38" width="16" height="16" rx="4" fill="none" stroke="#3a414e" stroke-width="1.2"/>
