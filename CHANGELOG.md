@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.0 (2026-12-06)
+
+- With Raidtech Edge Hub 0.16.1 or later, the game you are playing (cover, name, timer) shows in an Edge Island drawn
+  by the hub: placed away from buttons and text, ordered with the other Edges' islands, and following the island
+  settings of the control panel.
+
 ## 1.0.6 (2026-12-06)
 
 - Buttons get a clean outline look: Play is solid brass, Surprise me outlined in brass, round buttons ringed, the
