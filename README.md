@@ -5,8 +5,9 @@
 # EdgePlay
 
 **EdgePlay** puts the games installed on your PC on your **CORSAIR XENEON EDGE** touchscreen: their covers, a sheet
-for each one with your playtime and last session, a **Play** button, and a timer while you play. **Steam** and
-**Epic Games**, found by themselves, nothing to set up.
+for each one with your playtime and last session, a **Play** button, and a timer while you play. **Steam**, **Epic
+Games**, **Battle.net**, **Riot Client**, **Ubisoft Connect**, **GOG**, **Rockstar Games**, the **EA app** and **Xbox /
+Microsoft Store**, found by themselves, nothing to set up.
 
 It is an **Edge** for [Raidtech Edge](https://github.com/raidoudou/raidtech-edge), the free touch hub for the Xeneon
 Edge, installed in one tap from its **Store**.
@@ -19,14 +20,17 @@ Edge, installed in one tap from its **Store**.
 
 ## What it does
 
-- **Your library**: every game installed with Steam or Epic Games, with its cover, playtime, last played date and
-  size on disk. Steam's favorites and hidden games are kept; tools (Lossless Scaling, …) stay out of the way.
+- **Your library**: every game installed with one of these launchers, with its cover, playtime, last played date and
+  size on disk, and its launcher on its sheet. Steam's favorites and hidden games are kept; tools (Lossless Scaling,
+  …) stay out of the way.
 - **Shelves**: Recent, Playtime, A–Z, and Hidden for the games you set aside.
 - **A sheet per game**: big art, playtime, last played, size, Favorite and Hidden switches, and **Play**.
-- **Play**: starts the game through Steam or Epic and brings its window to the front when it opens. Already
-  running? The button becomes **Bring to front**.
+- **Play**: starts the game through its launcher and brings its window to the front when it opens. Already
+  running? The button becomes **Bring to front**. A game started outside the Xeneon is found too.
 - **While you play**: the game is marked as playing with its timer, and EdgePlay counts the session in your playtime.
-  On the other pages of the Xeneon, a small island shows the game and its clock; tap it to come back.
+  On the other pages of the Xeneon, its **Edge Island** shows the cover, the name and the clock; tap it to come back.
+  With Raidtech Edge Hub 0.16.1 or later, the hub draws it with the other Edges' islands and keeps it off buttons and
+  text; set it up in the control panel's **Edge Islands** card (tap the time at the bottom of the dock).
 - **Surprise me**: picks a game for you, more likely one you haven't played for a while.
 - **Settings**: six views, Animations on or off, and **Console keys** for buttons drawn as keys that sink when
   pressed. Works with the Xeneon lying or standing.
@@ -81,15 +85,16 @@ it like a trading card; favorites shine.
 1. Install **[Raidtech Edge Hub](https://github.com/raidoudou/raidtech-edge/releases/latest)** on your PC (Windows 10
    or 11, no iCUE needed), version 0.12.4 or later.
 2. On the Xeneon, open the **Store**, pick **EdgePlay**, tap **Install**.
-3. That's it: your Steam and Epic games show up by themselves, and the list follows what you install or uninstall.
+3. That's it: your games show up by themselves, and the list follows what you install or uninstall.
 
 Updates come through the Store.
 
 ## Privacy
 
-EdgePlay reads Steam's and Epic's own files on your PC to list your games and find their art, and never writes to
-them. Steam covers come from Steam's own cache; for an Epic game, the cover is downloaded once from the image address
-Epic's launcher already lists for it, then kept on your PC. No account, no sign-in, nothing sent about you. Your
+EdgePlay reads the launchers' own files on your PC to list your games and find their art, and never writes to them.
+Steam covers come from Steam's own cache; for an Epic game, the cover is downloaded once from the image address Epic's
+launcher already lists for it; when a launcher keeps no cover, it comes from the game's Steam store page. Covers are
+then kept on your PC. No account, no sign-in, nothing sent about you. Your
 favorites, hidden games, view and playtime stay in the hub's folder on your PC. The Xeneon only sends a game's id: the hub looks it up in its own list and never runs anything else.
 
 ## Logo
@@ -115,6 +120,7 @@ Bugs and ideas: [issues](https://github.com/raidoudou/edgeplay/issues). Changes:
 
 ## License
 
-[MIT](LICENSE). Steam is a trademark of Valve Corporation, Epic Games is a trademark of Epic Games, Inc., CORSAIR and
-XENEON are trademarks of CORSAIR. EdgePlay is not affiliated with any of them. The games in the pictures above are
+[MIT](LICENSE). Steam is a trademark of Valve Corporation, Epic Games is a trademark of Epic Games, Inc.; Battle.net,
+Riot Client, Ubisoft Connect, GOG, Rockstar Games, EA app and Xbox belong to their owners. CORSAIR and XENEON are
+trademarks of CORSAIR. EdgePlay is not affiliated with any of them. The games in the pictures above are
 made up.
