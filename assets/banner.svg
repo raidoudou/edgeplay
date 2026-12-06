@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="EdgePlay: your installed games by touch on the CORSAIR XENEON EDGE">
+  <defs>
+    <style>text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }</style>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0f3d"/><stop offset="1" stop-color="#8a3a3a"/></linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd36b"/><stop offset="1" stop-color="#ff6b3d"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0a0d12" stop-opacity=".85"/><stop offset=".6" stop-color="#0a0d12" stop-opacity="0"/></linearGradient>
+    <clipPath id="hero"><rect x="72" y="60" width="252" height="108" rx="6"/></clipPath>
+    <!-- the one-color mark (dock) -->
+    <path id="cross" d="M52 18H68Q74 18 74 24V46H96Q102 46 102 52V68Q102 74 96 74H74V96Q74 102 68 102H52Q46 102 46 96V74H24Q18 74 18 68V52Q18 46 24 46H46V24Q46 18 52 18ZM60 27L54 36H66ZM60 93L54 84H66ZM27 60L36 54V66ZM93 60L84 54V66Z" fill-rule="evenodd"/>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="#0d1016"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="23.5" fill="none" stroke="#232833"/>
+
+  <!-- left column: 64 from the edge, from y 66 (top of the Edge) to y 254 (bottom of the Edge) -->
+  <svg x="64" y="66" width="68" height="68" viewBox="0 0 120 120"><rect width="120" height="120" rx="26" fill="#F4B63F"/><g transform="translate(0 -2)"><path d="M52 18H68Q74 18 74 24V46H96Q102 46 102 52V68Q102 74 96 74H74V96Q74 102 68 102H52Q46 102 46 96V74H24Q18 74 18 68V52Q18 46 24 46H46V24Q46 18 52 18Z" fill="#A87816" transform="translate(0 5)"/><path d="M52 18H68Q74 18 74 24V46H96Q102 46 102 52V68Q102 74 96 74H74V96Q74 102 68 102H52Q46 102 46 96V74H24Q18 74 18 68V52Q18 46 24 46H46V24Q46 18 52 18Z" fill="#151A2C"/><g fill="#F4B63F" fill-opacity=".55"><path d="M60 27L54 36H66Z"/><path d="M60 93L54 84H66Z"/><path d="M27 60L36 54V66Z"/><path d="M93 60L84 54V66Z"/></g><circle cx="60" cy="60" r="7" fill="#E6EEF5" fill-opacity=".08"/></g></svg>
+  <text x="150" y="118" font-size="50" font-weight="800" fill="#ffffff" letter-spacing="-0.5">EdgePlay</text>
+  <text x="64" y="180" font-size="22" font-weight="600" fill="#eef2f6">Your games, one tap away, on your</text>
+  <text x="64" y="210" font-size="22" font-weight="600" fill="#f4b63f">CORSAIR XENEON EDGE</text>
+  <text x="64" y="254" font-size="15" fill="#8b95a5">Steam and Epic Games. Free and open source.</text>
+
+  <!-- the Edge: 64 from the right edge, y 66 to 254 -->
+  <svg x="556" y="66" width="580" height="188" viewBox="0 0 580 188">
+    <rect x="1" y="17" width="578" height="170" rx="18" fill="#07090d" stroke="#2a303c" stroke-width="2"/>
+    <rect x="12" y="28" width="556" height="148" rx="8" fill="#0a0d12"/>
+
+    <!-- dock: EdgePlay selected -->
+    <rect x="20" y="36" width="44" height="132" rx="10" fill="#141922"/>
+    <rect x="29" y="44" width="26" height="26" rx="8" fill="#3a3270"/>
+    <use href="#cross" transform="translate(32.4 46.4) scale(.2)" fill="#ffffff"/>
+    <g fill="none" stroke="#6f7a8a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M35 89l7-6 7 6M36.5 88v9h11v-9"/>
+      <rect x="35" y="113" width="6" height="6" rx="1.5"/><rect x="43" y="113" width="6" height="6" rx="1.5"/><rect x="35" y="121" width="6" height="6" rx="1.5"/><rect x="43" y="121" width="6" height="6" rx="1.5"/>
+      <path d="M36 145h12l-1 12H37zM39 145v-2a3 3 0 0 1 6 0v2"/>
+    </g>
+
+    <!-- top bar: title, shelves (Recent underlined), Surprise me outlined, gear -->
+    <text x="74" y="50" font-size="11" font-weight="800" fill="#eef2f6">EdgePlay</text>
+    <text x="134" y="50" font-size="8.5" font-weight="700" fill="#eef2f6">Recent</text>
+    <rect x="132" y="54" width="32" height="1.5" fill="#f4b63f"/>
+    <text x="174" y="50" font-size="8.5" fill="#8b95a5">Playtime</text>
+    <text x="216" y="50" font-size="8.5" fill="#8b95a5">A-Z</text>
+    <rect x="470" y="38" width="64" height="16" rx="4" fill="none" stroke="#f4b63f" stroke-width="1.4"/>
+    <text x="502" y="49" font-size="7.5" font-weight="700" fill="#f4b63f" text-anchor="middle">Surprise me</text>
+    <rect x="540" y="38" width="16" height="16" rx="4" fill="none" stroke="#3a414e" stroke-width="1.2"/>
+    <circle cx="548" cy="46" r="3.2" fill="none" stroke="#c9d3df" stroke-width="1.3"/>
+
+    <!-- the last game, big: a dusk over the sea, its name and Play -->
+    <g clip-path="url(#hero)">
+      <rect x="72" y="60" width="252" height="108" fill="url(#dusk)"/>
+      <circle cx="248" cy="118" r="30" fill="url(#sun)"/>
+      <rect x="72" y="124" width="252" height="44" fill="#2a0f3d"/>
+      <g fill="#ff6b3d" opacity=".7"><rect x="226" y="129" width="44" height="2" rx="1"/><rect x="232" y="135" width="32" height="2" rx="1"/><rect x="238" y="141" width="20" height="2" rx="1"/></g>
+      <g fill="#ffffff" opacity=".7"><circle cx="110" cy="72" r="1"/><circle cx="160" cy="80" r="1.2"/><circle cx="200" cy="68" r="1"/><circle cx="300" cy="76" r="1.2"/><circle cx="280" cy="90" r=".8"/></g>
+      <rect x="72" y="60" width="252" height="108" fill="url(#fade)"/>
+    </g>
+    <text x="84" y="118" font-size="17" font-weight="800" fill="#ffffff" letter-spacing=".5">EMBER TIDE</text>
+    <text x="84" y="132" font-size="6.5" font-weight="700" fill="#8b95a5">PLAYTIME</text>
+    <text x="84" y="142" font-size="8.5" font-weight="700" fill="#eef2f6">62 h 00</text>
+    <rect x="84" y="148" width="44" height="14" rx="3" fill="#f4b63f"/>
+    <path d="M94 151.5v7l5.5-3.5z" fill="#1a1406"/>
+    <text x="104" y="158.3" font-size="8" font-weight="800" fill="#1a1406">Play</text>
+
+    <!-- the others: two rows of covers -->
+    <g>
+      <rect x="332" y="60" width="34" height="52" rx="4" fill="#050b1f"/><circle cx="352" cy="88" r="10" fill="#3a6bff"/><ellipse cx="352" cy="88" rx="16" ry="4" fill="none" stroke="#c8d8ff" stroke-width="1.2" transform="rotate(-14 352 88)"/>
+      <rect x="370" y="60" width="34" height="52" rx="4" fill="#f3e7cf"/><circle cx="392" cy="82" r="3.5" fill="#1d3b58"/><path d="M392 78.5L376 72L392 85.5Z" fill="#1d3b58" opacity=".5"/><circle cx="388" cy="98" r="3.5" fill="#e2583e"/><path d="M388 94.5L374 88L388 101.5Z" fill="#e2583e" opacity=".5"/>
+      <rect x="408" y="60" width="34" height="52" rx="4" fill="#120d33"/><circle cx="432" cy="72" r="5" fill="#ff9d2e"/><g fill="#24196a"><rect x="410" y="90" width="7" height="22"/><rect x="418" y="82" width="8" height="30"/><rect x="427" y="94" width="6" height="18"/><rect x="434" y="86" width="7" height="26"/></g>
+      <rect x="446" y="60" width="34" height="52" rx="4" fill="#1b2a4a"/><path d="M446 112V96L455 80L462 94L470 76L480 96V112Z" fill="#8fb7e8"/>
+      <rect x="484" y="60" width="34" height="52" rx="4" fill="#3a2440"/><path d="M501 78l2 4.5 5 .5-3.8 3.3 1.2 4.9-4.4-2.7-4.4 2.7 1.2-4.9-3.8-3.3 5-.5z" fill="#ffe08a"/><path d="M492 96l1.2 2.7 3 .3-2.3 2 .7 2.9-2.6-1.6-2.6 1.6.7-2.9-2.3-2 3-.3z" fill="#ff8a5c"/>
+      <rect x="522" y="60" width="34" height="52" rx="4" fill="#3a200f"/><circle cx="536" cy="90" r="10" fill="#b5652d"/><circle cx="536" cy="90" r="3.5" fill="#24140b"/><circle cx="549" cy="76" r="6" fill="#f2c48d"/><circle cx="549" cy="76" r="2" fill="#24140b"/>
+
+      <rect x="332" y="116" width="34" height="52" rx="4" fill="#0b1033"/><path d="M342 140a10 10 0 0 1 20 0z" fill="#ff3dbb"/><g stroke="#41e8ff" stroke-width=".8" opacity=".8"><path d="M332 146h34M332 152h34M332 160h34M349 140L336 168M349 140L349 168M349 140L362 168"/></g>
+      <rect x="370" y="116" width="34" height="52" rx="4" fill="#06140f"/><g fill="#1f6b4a"><path d="M374 168l6-26 6 26z"/><path d="M384 168l6-30 6 30z"/><path d="M394 168l5-22 5 22z"/></g><circle cx="390" cy="156" r="5" fill="#ffc861" opacity=".6"/>
+      <rect x="408" y="116" width="34" height="52" rx="4" fill="#0d2238"/><circle cx="418" cy="130" r="5" fill="#f2e6c9"/><path d="M428 150v-16l8 16z" fill="#f2e6c9"/><rect x="408" y="152" width="34" height="16" fill="#2f8fb3"/>
+      <rect x="446" y="116" width="34" height="52" rx="4" fill="#1a0b12"/><g fill="#c2304f"><ellipse cx="463" cy="134" rx="4" ry="9"/><ellipse cx="463" cy="150" rx="4" ry="9"/><ellipse cx="455" cy="142" rx="9" ry="4"/><ellipse cx="471" cy="142" rx="9" ry="4"/></g><circle cx="463" cy="142" r="3" fill="#ffb3a7"/>
+      <rect x="484" y="116" width="34" height="52" rx="4" fill="#103a4a"/><rect x="492" y="140" width="18" height="4" fill="#ffffff"/><rect x="497" y="135" width="8" height="5" fill="#ffe66b"/><rect x="484" y="146" width="34" height="22" fill="#36c2a6"/>
+      <rect x="522" y="116" width="34" height="52" rx="4" fill="#04121f"/><g fill="none" stroke="#1e7bd8" stroke-width="1.4"><circle cx="539" cy="142" r="5"/><circle cx="539" cy="142" r="11"/></g><circle cx="539" cy="142" r="8" fill="none" stroke="#9ff0ff" stroke-width="1.2"/>
+    </g>
+    <circle cx="80" cy="68" r="5" fill="#0a0d12" fill-opacity=".7"/><path d="M80 65.2l.9 1.9 2 .2-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.2z" fill="#ffd25a"/>
+  </svg>
+</svg>

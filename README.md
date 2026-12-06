@@ -1,0 +1,120 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="EdgePlay: your installed games by touch on the CORSAIR XENEON EDGE" width="100%">
+</p>
+
+# EdgePlay
+
+**EdgePlay** puts the games installed on your PC on your **CORSAIR XENEON EDGE** touchscreen: their covers, a sheet
+for each one with your playtime and last session, a **Play** button, and a timer while you play. **Steam** and
+**Epic Games**, found by themselves, nothing to set up.
+
+It is an **Edge** for [Raidtech Edge](https://github.com/raidoudou/raidtech-edge), the free touch hub for the Xeneon
+Edge, installed in one tap from its **Store**.
+
+<p align="center">
+  <img src="assets/edgeplay-demo.gif" alt="EdgePlay on the Xeneon Edge: sorting the library, a game's sheet, Play and its timer, the island on the home screen, then the Carousel and Cartridges views" width="100%">
+</p>
+
+<p align="center"><sub>Demo with made-up games and covers. <a href="assets/edgeplay-demo.mp4">Full-size video (2560 × 720)</a></sub></p>
+
+## What it does
+
+- **Your library**: every game installed with Steam or Epic Games, with its cover, playtime, last played date and
+  size on disk. Steam's favorites and hidden games are kept; tools (Lossless Scaling, …) stay out of the way.
+- **Shelves**: Recent, Playtime, A–Z, and Hidden for the games you set aside.
+- **A sheet per game**: big art, playtime, last played, size, Favorite and Hidden switches, and **Play**.
+- **Play**: starts the game through Steam or Epic and brings its window to the front when it opens. Already
+  running? The button becomes **Bring to front**.
+- **While you play**: the game is marked as playing with its timer, and EdgePlay counts the session in your playtime.
+  On the other pages of the Xeneon, a small island shows the game and its clock; tap it to come back.
+- **Surprise me**: picks a game for you, more likely one you haven't played for a while.
+- **Settings**: six views, Animations on or off, and **Console keys** for buttons drawn as keys that sink when
+  pressed. Works with the Xeneon lying or standing.
+
+## Views
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/featured.png" alt="Featured view: the last game played big with its Play button, the others in two rows beside it"><br><b>Featured</b>: your last game big, Play right there</td>
+    <td width="50%"><img src="assets/grid.png" alt="Full grid view: wide banners of every game"><br><b>Full grid</b>: wide banners, the whole library at once</td>
+  </tr>
+  <tr>
+    <td><img src="assets/shelf.png" alt="Shelf view: a row of large covers"><br><b>Shelf</b>: a row of covers, a grid standing up</td>
+    <td><img src="assets/carousel.png" alt="Carousel view: one big cover in the middle with its name and Play, the others on each side"><br><b>Carousel</b>: one big cover in the middle, swipe for the next</td>
+  </tr>
+  <tr>
+    <td><img src="assets/list.png" alt="List view: one line per game with playtime, last played, size and a Play button"><br><b>List</b>: one line per game, with its facts and Play</td>
+    <td><img src="assets/cartridges.png" alt="Cartridges view: games as cartridges in a rack, one inserted into a gray retro console whose screen shows the game"><br><b>Cartridges</b>: slide a cartridge into the console</td>
+  </tr>
+</table>
+
+**Cartridges** is the special one: tap a game and its cartridge flies into the console, whose screen lights up with
+the game. Tap the cartridge or **EJECT** to take it out. Hold a cartridge in the rack to look at it up close and tilt
+it like a trading card; favorites shine.
+
+## A game's sheet
+
+<p align="center">
+  <img src="assets/sheet.png" alt="A game's sheet: the game's art across the screen, its name, playtime, last played, size, Favorite and Hidden switches and a big Play button" width="100%">
+</p>
+
+## Settings
+
+<p align="center">
+  <img src="assets/settings.png" alt="Settings: a card per view with a drawing of it, and the Animations and Console keys switches" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/console-keys.png" alt="Featured view with Console keys on: brass keys with a lip, the shelves in a sunken tray" width="100%">
+</p>
+
+<p align="center"><sub>Console keys on.</sub></p>
+
+## Standing
+
+<p align="center">
+  <img src="assets/standing.png" alt="EdgePlay with the Xeneon standing: the shelf as a grid of covers, three per row, and the dock at the bottom" width="240">
+</p>
+
+## Install
+
+1. Install **[Raidtech Edge Hub](https://github.com/raidoudou/raidtech-edge/releases/latest)** on your PC (Windows 10
+   or 11, no iCUE needed), version 0.12.4 or later.
+2. On the Xeneon, open the **Store**, pick **EdgePlay**, tap **Install**.
+3. That's it: your Steam and Epic games show up by themselves, and the list follows what you install or uninstall.
+
+Updates come through the Store.
+
+## Privacy
+
+EdgePlay reads Steam's and Epic's own files on your PC to list your games and find their art, and never writes to
+them. Steam covers come from Steam's own cache; for an Epic game, the cover is downloaded once from the image address
+Epic's launcher already lists for it, then kept on your PC. No account, no sign-in, nothing sent about you. Your
+favorites, hidden games, view and playtime stay in the hub's folder on your PC. The Xeneon only sends a game's id: the hub looks it up in its own list and never runs anything else.
+
+## Logo
+
+<p>
+  <img src="assets/logo.svg" width="96" alt="EdgePlay logo in color">
+  &nbsp;
+  <img src="assets/logo-mono.svg" width="96" alt="EdgePlay logo in one color">
+</p>
+
+A gamepad's directional cross on a brass tile. In color in the Edges app and the Store; in one color
+(`assets/logo-mono.svg`, `currentColor`) in the dock and on the home screen.
+
+## Source code
+
+EdgePlay is built from the [Raidtech Edge repository](https://github.com/raidoudou/raidtech-edge)
+([`modules/edgeplay`](https://github.com/raidoudou/raidtech-edge/tree/main/modules/edgeplay)), because it shares the
+hub's packages. The files the Store installs are in the
+[catalogue](https://github.com/raidoudou/raidtech-edge-modules/tree/main/modules/edgeplay), each one checked against
+its SHA-256 before it is installed.
+
+Bugs and ideas: [issues](https://github.com/raidoudou/edgeplay/issues). Changes: [CHANGELOG](CHANGELOG.md).
+
+## License
+
+[MIT](LICENSE). Steam is a trademark of Valve Corporation, Epic Games is a trademark of Epic Games, Inc., CORSAIR and
+XENEON are trademarks of CORSAIR. EdgePlay is not affiliated with any of them. The games in the pictures above are
+made up.
