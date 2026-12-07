@@ -6,8 +6,9 @@
 
 **EdgeStart** puts the games installed on your PC on your **CORSAIR XENEON EDGE** touchscreen: their covers, a sheet
 for each one with your playtime and last session, a **Play** button, and a timer while you play. **Steam**, **Epic
-Games**, **Battle.net**, **Riot Client**, **Ubisoft Connect**, **GOG**, **Rockstar Games**, the **EA app** and **Xbox /
-Microsoft Store**, found by themselves, nothing to set up.
+Games**, **Battle.net**, **Riot Client**, **Ubisoft Connect**, **GOG**, **Rockstar Games**, the **EA app**, **Xbox /
+Microsoft Store**, **Amazon Games**, **HoYoPlay**, the **RSI Launcher** (Star Citizen), **Roblox** and **Minecraft**
+(with your Prism Launcher, PolyMC and ATLauncher instances), found by themselves, nothing to set up.
 
 It is an **Edge** for [Raidtech Edge](https://github.com/raidoudou/raidtech-edge), the free touch hub for the Xeneon
 Edge, installed in one tap from its **Store**.
@@ -28,9 +29,10 @@ Edge, installed in one tap from its **Store**.
 - **Play**: starts the game through its launcher and brings its window to the front when it opens. Already
   running? The button becomes **Bring to front**. A game started outside the Xeneon is found too.
 - **While you play**: the game is marked as playing with its timer, and EdgeStart counts the session in your playtime.
-  On the other pages of the Xeneon, its **Edge Island** shows the cover, the name and the clock; tap it to come back.
-  With Raidtech Edge Hub 0.16.1 or later, the hub draws it with the other Edges' islands and keeps it off buttons and
-  text; set it up in the control panel's **Edge Islands** card (tap the time at the bottom of the dock).
+  On the other pages of the Xeneon, its **Edge Island** shows the game's art behind its cover, the name and the
+  clock; next to other islands it shrinks to the round cover and the time played. Tap it to come back. With Raidtech
+  Edge Hub 0.16.1 or later, the hub draws it with the other Edges' islands and keeps it off buttons and text; set it
+  up in the control panel's **Edge Islands** card (tap the time at the bottom of the dock).
 - **Surprise me**: picks a game for you, more likely one you haven't played for a while.
 - **Settings**: six views, Animations on or off, and **Console keys** for buttons drawn as keys that sink when
   pressed. Works with the Xeneon lying or standing.
@@ -54,7 +56,7 @@ Edge, installed in one tap from its **Store**.
 
 **Cartridges** is the special one: tap a game and its cartridge flies into the console, whose screen lights up with
 the game. Tap the cartridge or **EJECT** to take it out. Hold a cartridge in the rack to look at it up close and tilt
-it like a trading card; favorites shine.
+it like a trading card. A favorite is a gold edition, with a foil label a rainbow glint crosses.
 
 ## A game's sheet
 
@@ -94,8 +96,9 @@ Updates come through the Store.
 EdgeStart reads the launchers' own files on your PC to list your games and find their art, and never writes to them.
 Steam covers come from Steam's own cache; for an Epic game, the cover is downloaded once from the image address Epic's
 launcher already lists for it; when a launcher keeps no cover, it comes from the game's Steam store page. Covers are
-then kept on your PC. No account, no sign-in, nothing sent about you. Your
-favorites, hidden games, view and playtime stay in the hub's folder on your PC. The Xeneon only sends a game's id: the hub looks it up in its own list and never runs anything else.
+then kept on your PC. No account, no sign-in, nothing sent about you. Your favorites, hidden games, view and playtime
+stay in the hub's folder on your PC. The Xeneon only sends a game's id: the hub looks it up in its own list and never
+runs anything else.
 
 ## Logo
 

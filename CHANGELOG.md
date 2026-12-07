@@ -1,14 +1,74 @@
 # Changelog
 
+## 1.7.2 (2026-12-06)
+
+- EdgeStart's icon in the dock and on the home screen is the same size as the other Edges' (Raidtech Edge Hub 0.16.10).
+
 ## 1.7.1 (2026-12-06)
 
 - EdgePlay is now called **EdgeStart**. Your games, settings and playtime stay as they are (the Store id is still `edgeplay`).
+
+## 1.7.0 (2026-12-06)
+
+- New Edge Island while you play (Raidtech Edge Hub 0.16.5 or later): alone, the game's art fills the pill behind its
+  box cover, with a live dot next to "Playing"; next to other islands, it shrinks to the round cover and the time
+  played, with a ring that goes round each hour.
+
+## 1.6.1 (2026-12-06)
+
+- Cartridges: a gold edition's contacts sit in a shaded recess, so they show on the gold shell, and its label no longer
+  has holo lines (the rainbow glint stays).
+
+## 1.6.0 (2026-12-06)
+
+- Cartridges: a favorite is now a gold edition, with a gold shell and a foil label that a rainbow glint crosses every
+  few seconds (a still sheen with animations off). It replaces the star.
+
+## 1.5.1 (2026-12-06)
+
+- Cartridges standing: with few games, the cartridges in the rack grow too, in fewer and wider columns; with many,
+  they keep their size and the rack scrolls down.
+
+## 1.5.0 (2026-12-06)
+
+- Cartridges: the console keeps the same size whatever the number of games, in the bottom right corner (along the
+  bottom when standing). With few games, the cartridges in the rack grow to fill the room, on one row; with many, they
+  keep their size on two rows and the rack scrolls.
+
+## 1.4.2 (2026-12-06)
+
+- Cartridges: the console is narrower, at most one and a half times as wide as it is tall.
+
+## 1.4.1 (2026-12-06)
+
+- Cartridges: with only a few games, the console no longer stretches across the screen.
+
+## 1.4.0 (2026-12-06)
+
+- More launchers: Star Citizen (RSI Launcher), Roblox (official or through Bloxstrap), HoYoPlay (Genshin Impact,
+  Honkai: Star Rail, Zenless Zone Zero) and Amazon Games.
+- Minecraft: the official launcher, and each instance of Prism Launcher, PolyMC and ATLauncher as its own tile (with
+  Prism's playtime), recognized while it runs.
 
 ## 1.3.0 (2026-12-06)
 
 - With Raidtech Edge Hub 0.16.1 or later, the game you are playing (cover, name, timer) shows in an Edge Island drawn
   by the hub: placed away from buttons and text, ordered with the other Edges' islands, and following the island
   settings of the control panel.
+
+## 1.2.0 (2026-12-06)
+
+- EA app and Xbox / Microsoft Store games too.
+
+## 1.1.0 (2026-12-06)
+
+- Battle.net, Riot Client, Ubisoft Connect, GOG and Rockstar Games games next to Steam and Epic (covers from the Steam
+  store when the launcher keeps none), and the launcher on each game's sheet.
+
+## 1.0.7 (2026-12-06)
+
+- A game already running is found on its own: at once when the hub starts or when Play finds it open, and Steam games
+  started outside Steam by their install folder.
 
 ## 1.0.6 (2026-12-06)
 
