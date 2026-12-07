@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.4 (2026-12-07)
+
+- Star Citizen and Roblox have their cover, banner and logo (Steam does not sell them, so they only had letter tiles).
+
 ## 1.7.3 (2026-12-07)
 
 - The title at the top and the Cartridges console now say EdgeStart (they still said EdgePlay).

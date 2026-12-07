@@ -95,7 +95,8 @@ Updates come through the Store.
 
 EdgeStart reads the launchers' own files on your PC to list your games and find their art, and never writes to them.
 Steam covers come from Steam's own cache; for an Epic game, the cover is downloaded once from the image address Epic's
-launcher already lists for it; when a launcher keeps no cover, it comes from the game's Steam store page. Covers are
+launcher already lists for it; when a launcher keeps no cover, it comes from the game's Steam store page, and for Star
+Citizen and Roblox, which Steam does not sell, from a fixed picture on SteamGridDB's image server. Covers are
 then kept on your PC. No account, no sign-in, nothing sent about you. Your favorites, hidden games, view and playtime
 stay in the hub's folder on your PC. The Xeneon only sends a game's id: the hub looks it up in its own list and never
 runs anything else.
