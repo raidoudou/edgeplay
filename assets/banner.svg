@@ -17,7 +17,7 @@
   <text x="150" y="118" font-size="50" font-weight="800" fill="#ffffff" letter-spacing="-0.5">EdgeStart</text>
   <text x="64" y="180" font-size="22" font-weight="600" fill="#eef2f6">Your games, one tap away, on your</text>
   <text x="64" y="210" font-size="22" font-weight="600" fill="#f4b63f">CORSAIR XENEON EDGE</text>
-  <text x="64" y="254" font-size="15" fill="#8b95a5">Steam and Epic Games. Free and open source.</text>
+  <text x="64" y="254" font-size="15" fill="#8b95a5">Steam, Epic, GOG, Battle.net, Xbox and more. Free and open source.</text>
 
   <!-- the Edge: 64 from the right edge, y 66 to 254 -->
   <svg x="556" y="66" width="580" height="188" viewBox="0 0 580 188">
@@ -40,6 +40,7 @@
     <rect x="140" y="54" width="32" height="1.5" fill="#f4b63f"/>
     <text x="182" y="50" font-size="8.5" fill="#8b95a5">Playtime</text>
     <text x="224" y="50" font-size="8.5" fill="#8b95a5">A-Z</text>
+    <text x="250" y="50" font-size="8.5" fill="#8b95a5">Hidden</text>
     <rect x="470" y="38" width="64" height="16" rx="4" fill="none" stroke="#f4b63f" stroke-width="1.4"/>
     <text x="502" y="49" font-size="7.5" font-weight="700" fill="#f4b63f" text-anchor="middle">Surprise me</text>
     <rect x="540" y="38" width="16" height="16" rx="4" fill="none" stroke="#3a414e" stroke-width="1.2"/>

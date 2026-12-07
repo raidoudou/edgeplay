@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.3 (2026-12-07)
+
+- The title at the top and the Cartridges console now say EdgeStart (they still said EdgePlay).
+
 ## 1.7.2 (2026-12-06)
 
 - EdgeStart's icon in the dock and on the home screen is the same size as the other Edges' (Raidtech Edge Hub 0.16.10).
